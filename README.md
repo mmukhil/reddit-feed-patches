@@ -5,6 +5,7 @@ Personal patches for the Reddit Android app, used together with the [Morphe](htt
 ## ❓ About
 
 - **Fix swiping between Popular posts**: with ads hidden, posts opened from Popular could not be swiped to the next post.
+- **Following feed sort options**: adds Hot, Top and Rising to the sort menu of the Following feed, which only has Best and New. Top has a time range: past hour, 24 hours, week, month, year or all time.
 
 Tested against Reddit 2026.40.0.
 
