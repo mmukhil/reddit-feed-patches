@@ -1,4 +1,4 @@
-rootProject.name = "reddit-feed-sort-patch"
+rootProject.name = "reddit-feed-patches"
 
 pluginManagement {
     repositories {

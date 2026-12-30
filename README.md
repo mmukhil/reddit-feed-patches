@@ -12,9 +12,9 @@ Tested against Reddit 2026.40.0.
 
 ### How to use these patches
 
-Click the button below, or manually add this repo url to Morphe Manager: https://github.com/mmukhil/reddit-feed-sort-patch
+Click the button below, or manually add this repo url to Morphe Manager: https://github.com/mmukhil/reddit-feed-patches
 
-<a href="https://morphe.software/add-source?github=mmukhil/reddit-feed-sort-patch">
+<a href="https://morphe.software/add-source?github=mmukhil/reddit-feed-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 

@@ -16,10 +16,10 @@ patches {
     about {
         name = "mmukhil's Reddit patches"
         description = "Fixes and sorting options for Reddit feeds"
-        source = "git@github.com:mmukhil/reddit-feed-sort-patch.git"
+        source = "git@github.com:mmukhil/reddit-feed-patches.git"
         author = "mmukhil"
         contact = "na"
-        website = "https://github.com/mmukhil/reddit-feed-sort-patch"
+        website = "https://github.com/mmukhil/reddit-feed-patches"
         license = "GPLv3"
     }
 }
