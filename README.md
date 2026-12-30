@@ -1,18 +1,18 @@
-# 👋🧩 Morphe Patches template
+# Reddit feed patches
 
-Template repository for Morphe Patches.
+Personal patches for the Reddit Android app, used together with the [Morphe](https://morphe.software) patches.
 
 ## ❓ About
 
-Patches for apps I like.
+- **Fix swiping between Popular posts**: with ads hidden, posts opened from Popular could not be swiped to the next post.
 
-<!-- TODO: Update this about section with a brief introduction/summary about this repo and what it offers. -->
+Tested against Reddit 2026.40.0.
 
 ### How to use these patches
 
-Click the button below, or manually add this repo url to Morphe Manager: https://github.com/xyz-user/xyz-patches
+Click the button below, or manually add this repo url to Morphe Manager: https://github.com/mmukhil/reddit-feed-sort-patch
 
-<a href="https://morphe.software/add-source?github=xyz-user/xyz-patches">
+<a href="https://morphe.software/add-source?github=mmukhil/reddit-feed-sort-patch">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
@@ -147,4 +147,4 @@ See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation
 
 ## 📜 License
 
-UserXYZ Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+These patches are licensed under the [GNU General Public License v3.0](LICENSE)

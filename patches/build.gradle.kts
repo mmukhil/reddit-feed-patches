@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.mmukhil"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
+        name = "mmukhil's Reddit patches"
+        description = "Fixes and sorting options for Reddit feeds"
+        source = "git@github.com:mmukhil/reddit-feed-sort-patch.git"
+        author = "mmukhil"
         contact = "na"
-        website = "na"
+        website = "https://github.com/mmukhil/reddit-feed-sort-patch"
         license = "GPLv3"
     }
 }
