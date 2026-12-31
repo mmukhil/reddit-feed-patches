@@ -1,12 +1,13 @@
 # Reddit feed patches
 
-Patches that fix swiping between posts and add sorting to the Following feed in the Reddit Android app. For use with [Morphe](https://morphe.software).
+Patches that improve swiping between posts and add sorting to the Following feed in the Reddit Android app. For use with [Morphe](https://morphe.software).
 
 ## ❓ About
 
 - **Fix swiping between Popular posts**: with ads hidden, posts opened from Popular could not be swiped to the next post.
 - **Keep swiping between posts**: swiping stopped after the first few posts in every feed, even with more posts loaded.
 - **Load more posts while swiping**: swiping ended at the last post the feed had loaded. The feed now loads its next page when swiping gets near that post, the same way as when scrolling.
+- **Preload comments of the next post**: comments took about a second to load after each swipe. The next post now loads its comments while the current one is shown.
 - **Following feed sort options**: adds Hot, Top and Rising to the sort menu of the Following feed, which only has Best and New. Top has a time range: past hour, 24 hours, week, month, year or all time.
 
 Tested with Reddit 2026.40.0 and Morphe Patches 2.8.0. Other Reddit versions may not work.
