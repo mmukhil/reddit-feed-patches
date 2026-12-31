@@ -29,7 +29,11 @@ If something does not work, [open an issue](https://github.com/mmukhil/reddit-fe
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-The patch list appears here with the first release.
+> **[v1.0.0](https://github.com/mmukhil/reddit-feed-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**4 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Reddit**](PATCHES.md#reddit-comredditfrontpage) | 4 | `2026.40.0` | [`com.reddit.frontpage`](https://play.google.com/store/apps/details?id=com.reddit.frontpage) |
 <!-- PATCHES_END -->
 
 ### 🛠️ Building locally
