@@ -1,6 +1,8 @@
 package app.mmukhil.patches.reddit.sort
 
 import app.mmukhil.patches.shared.Constants.COMPATIBILITY_REDDIT
+import app.mmukhil.patches.shared.addField
+import app.mmukhil.patches.shared.addStaticMethod
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.instructions
@@ -11,21 +13,15 @@ import app.morphe.patcher.patch.patch
 import app.morphe.patcher.resource.ResourceType
 import app.morphe.patcher.resource.resourceId
 import app.morphe.patcher.util.proxy.mutableTypes.MutableClass
-import app.morphe.patcher.util.proxy.mutableTypes.MutableField.Companion.toMutable
 import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
-import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod.Companion.toMutable
 import com.android.tools.smali.dexlib2.AccessFlags
 import com.android.tools.smali.dexlib2.Opcode
-import com.android.tools.smali.dexlib2.builder.MutableMethodImplementation
 import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.TwoRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.reference.FieldReference
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
-import com.android.tools.smali.dexlib2.immutable.ImmutableField
-import com.android.tools.smali.dexlib2.immutable.ImmutableMethod
-import com.android.tools.smali.dexlib2.immutable.ImmutableMethodParameter
 
 private const val LIST_CLASS = "Ljava/util/List;"
 private const val STRING_CLASS = "Ljava/lang/String;"
@@ -317,42 +313,6 @@ val followingSortOptionsPatch = patch(
 
         // endregion
     }
-}
-
-/**
- * @return Smali reference of the added field.
- */
-private fun MutableClass.addField(name: String, type: String, extraAccessFlags: Int = 0): String {
-    val accessFlags = AccessFlags.PUBLIC.value or extraAccessFlags
-    val field = ImmutableField(this.type, name, type, accessFlags, null, null, null).toMutable()
-    if (AccessFlags.STATIC.isSet(accessFlags)) staticFields.add(field) else instanceFields.add(field)
-    return "${this.type}->$name:$type"
-}
-
-/**
- * @param localRegisters Number of registers besides the parameters.
- * @return Smali reference of the added method.
- */
-private fun MutableClass.addStaticMethod(
-    name: String,
-    parameterTypes: List<String>,
-    returnType: String,
-    localRegisters: Int,
-    smali: String
-): String {
-    methods.add(
-        ImmutableMethod(
-            type,
-            name,
-            parameterTypes.map { ImmutableMethodParameter(it, null, null) },
-            returnType,
-            AccessFlags.PUBLIC.value or AccessFlags.STATIC.value,
-            null,
-            null,
-            MutableMethodImplementation(localRegisters + parameterTypes.size)
-        ).toMutable().apply { addInstructions(0, smali) }
-    )
-    return "$type->$name(${parameterTypes.joinToString("")})$returnType"
 }
 
 /**
