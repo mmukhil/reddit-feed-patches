@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/mmukhil/reddit-feed-patches/compare/v1.0.0...v1.1.0) (2026-12-31)
+
+### ✨ New Features
+
+* **reddit:** preload comments of the next post while swiping ([1827531](https://github.com/mmukhil/reddit-feed-patches/commit/1827531f9036914307dcb16c196fc25db9a01a42))
+
 ## 1.0.0 (2026-12-31)
 
 ### ✨ New Features
