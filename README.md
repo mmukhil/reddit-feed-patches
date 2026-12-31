@@ -68,15 +68,12 @@ To start using this template, follow these steps:
 
 To develop and release your Patches using this template:
 
-- **Make all changes to the `dev` branch.**
 - For local development work build your patches using the gradle task `./gradlew buildAndroid` to generate the mpp file found in `patches/build/libs/patches-*.mpp`. Apply your patches locally using Morphe Desktop tool like any other patch bundle.
 - Always use [Semantic commit](https://kapeli.com/cheat_sheets/Semantic_Commits.docset/Contents/Resources/Documents/index) messages for commits. To keep it simple use only 3 commit message types: 
   - `feat: Added a new feature`
   - `fix: Some problem now fixed`
   - `chore: Random change you do not want in the user facing changelog`
-- Commits of `fix:` and `feat:` will automatically generate new pre-releases and `chore:` will not create a new release.
-- Users can apply your dev branch releases by enabling `pre-release` in Morphe Manager patch sources.
-- When your dev branch is ready, and you want a stable release, merge dev branch to main (do not squash, and only merge).
+- Commits of `fix:` and `feat:` on the main branch will automatically generate new releases and `chore:` will not create a new release.
 - **Always use semantic release (release.yml)**. Do not manually upload or create releases by hand
   because many files must be updated and release.yml handles everything.
 
